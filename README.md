@@ -70,64 +70,71 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "about": {
-    "description": "string",
-    "subscribers": "string",
-    "subscribers_extracted": 0,
-    "videos": "string",
-    "views": "string",
-    "joined_date_text": "string",
-    "joined_date": "2026-01-01T12:00:00Z",
+    "description": "SUBSCRIBE FOR A COOKIE! New MrBeast or MrBeast Gaming video every single Saturday at noon eastern time! Accomplishments: - Raised $20,000,000 To Plant 20,000,000 Trees - Removed 30,000,000 pounds of trash from the ocean - Helped 2,000 people walk again - Helped 1,000 blind people see - Helped 1,000 deaf people hear - Built wells in Africa - Built and gave away 100 houses - Adopted every dog in a…",
+    "subscribers": "530M subscribers",
+    "subscribers_extracted": 530000000,
+    "videos": "1,021 videos",
+    "views": "150,233,482,318 views",
+    "joined_date_text": "Joined Feb 19, 2012",
+    "joined_date": "2012-02-19",
     "links": [
-      "string"
+      "https://www.instagram.com/mrbeast/",
+      "https://twitter.com/MrBeast",
+      "https://facebook.com/mrbeast/"
     ]
   },
   "channel": {
-    "handle": "string",
-    "id": "1234567890",
-    "title": "string",
-    "subscribers": "string",
-    "videos": "string",
-    "description": "string",
-    "keywords": "string",
+    "handle": "http://www.youtube.com/@MrBeast",
+    "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+    "title": "MrBeast",
+    "subscribers": "530M subscribers",
+    "videos": "1,021 videos",
+    "description": "SUBSCRIBE FOR A COOKIE! New MrBeast or MrBeast Gaming video every single Saturday at noon eastern time! Accomplishments: - Raised $20,000,000 To Plant 20,000,000 Trees - Removed 30,000,000 pounds of trash from the ocean - Helped 2,000 people walk again - Helped 1,000 blind people see - Helped 1,000 deaf people hear - Built wells in Africa - Built and gave away 100 houses - Adopted every dog in a…",
+    "keywords": "mrbeast6000 beast mrbeast Mr.Beast mr",
     "available_countries": [
-      "string"
+      "BM",
+      "CA",
+      "RE",
+      "BT",
+      "MA"
     ],
-    "tags": [
-      "string"
-    ],
-    "facebook_profile_id": "1234567890",
-    "first_link": "https://example.com/...",
-    "is_family_safe": false,
-    "avatar": "string",
-    "banner": "string"
+    "tags": [],
+    "facebook_profile_id": "mrbeast",
+    "first_link": "https://www.instagram.com/mrbeast/",
+    "is_family_safe": true,
+    "avatar": "https://yt3.googleusercontent.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s900-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/mHMO_eEMp0dPvh0ADwXhPXNYb_GnjSVsLI8biqF1CpxT8OPl7izhNQsDPD3JHhd5y5Mg9GrP=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
   },
   "highlighted_video": {
-    "id": "1234567890",
-    "title": "string",
-    "link": "https://example.com/...",
-    "description": "string",
+    "id": "6C-xmYnZ_Rc",
+    "title": "Drive Around Earth In Lamborghini, Keep It!",
+    "link": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
+    "description": "Want a chance to win this Lambo? Download Whatnot, follow me so you get notified when the 100 car giveaway stream starts. We’re streaming live at 11/29 at 2 PM ET and when we hit 1M viewers we’re giving away the Lambo. So tell your friends and family to join too! ",
     "external_links": [
-      "string"
+      "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1haWY4MkczdUk0ZVJBNVA4Umc3bXhZb3xBTnNnTVlUV0I1a1EtNktrOEY3ZGxsNXd2WDJKWHlfUTZyYWpzSml1MU5GN2otZy1Qd2owNWZ2SU1jLTQxUExuN0pQS3hxMHg1eFRCV081RmwtZXhicWxCcVBRNjFaZDlrN1Mt&q=https%3A%2F%2Fwhatnot.com%2Finvite%2Fmrbeast",
+      "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1haE43cHhrYzNWME5qa0pQX3RfT2VtUHxBTnNnTVlSdkRCZkFPNDItS2Y2YzhwZVB2VmVJYVZOd2g1WjJpY1BZTi1rNktuTUNYMF9memJtYWp5YkpGdzR6NENvdFJtS3pJSFRSSkJOc1RPNUxkaWZQbXp0QXJfMkNfQzNs&q=https%3A%2F%2Fstarbucks.app.link%2FMrBeast",
+      "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1hakZkSm1FUTFRcDVwWmpJNU5ZWUR2U3xBTnNnTVlTTW14WGw1Yy1NQ2hyV2FoSXo5ZTI0bXdUTlBxVGpEZTNDb1NjcTlUZDQ2UzRjUmlLWG1MZU4tVlBzdllvTTF0UlR2ckJPYmxUQ1g0TW9uNnk1eU9aemY3aUtRaVFr&q=https%3A%2F%2Fwww.walmart.com%2Fbrowse%2F0%3Ffacet%3Dbrand%253AMrBeast%2BLab%26sort%3Dnew",
+      "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1hZ0cyUWJ1djJMckRMS1I2WTBnZXJBVnxBTnNnTVlTZzFYQk01N0daNVNOaUVZZE5XelpSSlVXN2FPQWJHY0V4T0d0Snc3LXJid19IVi1yS2ZxLTFDbFNKQlR2SzNtOVdCeVNQN3VlVUd0SEp3TTkwdDhDZTJzOG80QVFl&q=https%3A%2F%2Fwww.target.com%2Fb%2Fmrbeast-lab%2F-%2FN-q643leplfr8",
+      "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1hZ09yaGlYSmdWdWNORy1LTkFoc2g0YXxBTnNnTVlTMjMtMk9jbURQaDdjV2Rsd1JncFZGY1VTNlkwUWdsVHVsdzBJaHY3Y3BaeUhJcnliN0VyMjhjZ1IxUzRlZEZDVFlPQ1N4eTRkY1RSOTUwTV9oeXkyMXRaU2Qyc0to&q=https%3A%2F%2Fwww.amazon.com%2Fstores%2FMrBeastLab%2Fpage%2F014CEE25-218D-402D-9147-023CB9E503D6"
     ],
-    "views": "string",
-    "published_time": "string"
+    "views": "142778468",
+    "published_time": "2w ago"
   },
   "videos_sections": [
     {
-      "section_title": "string",
-      "videos": [
-        "string"
-      ]
-    }
-  ],
-  "shorts_sections": [
+      "section_title": "New Uploads",
+      "videos": []
+    },
     {
-      "section_title": "string",
-      "videos": [
-        "string"
-      ]
+      "section_title": "Popular videos",
+      "videos": []
+    },
+    {
+      "section_title": "Sub To All Channels For Cookie",
+      "videos": []
     }
   ],
+  "shorts_sections": [],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -173,19 +180,49 @@ Values are type placeholders from the API's published schema, not real data.
 {
   "comments": [
     {
-      "comment_id": "1234567890",
-      "link": "https://example.com/...",
+      "comment_id": "UgwW_cL1iucaVqoLCZV4AaABAg",
+      "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&lc=UgwW_cL1iucaVqoLCZV4AaABAg",
       "channel": {
-        "id": "1234567890",
-        "handle": "string",
-        "link": "https://example.com/...",
-        "thumbnail": "string"
+        "id": "UCoy2vOg3H7b3xBJ4ApgqiNw",
+        "handle": "@cal3819",
+        "link": "https://www.youtube.com/@cal3819",
+        "thumbnail": "https://yt3.ggpht.com/N2fVkwHDXMh3cTFmTROnSKyVKlofY3SDaX74aWglH4Kp7FKJKs3_qCF86EG3yMFB0mm2pyCZvQ=s88-c-k-c0x00ffffff-no-rj"
       },
-      "published_date": "2026-01-01T12:00:00Z",
-      "text": "string",
-      "likes": "string",
-      "replies": "string",
-      "replies_next_page_token": "string"
+      "published_date": "7 years ago",
+      "text": "When they put ads so you can't rickroll anymore",
+      "likes": "130K",
+      "replies": "710",
+      "replies_next_page_token": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd3V19jTDFpdWNhVnFvTENaVjRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3dXX2NMMWl1Y2FWcW9MQ1pWNEFhQUJBZw%3D%3D"
+    },
+    {
+      "comment_id": "UgwPwTibxdgqCHZxktd4AaABAg",
+      "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&lc=UgwPwTibxdgqCHZxktd4AaABAg",
+      "channel": {
+        "id": "UCdi6tGxvFvTRGe-7dAn7m7w",
+        "handle": "@bdr8823",
+        "link": "https://www.youtube.com/@bdr8823",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kcDoQJUNDkDzTrA5kaF5ADVujN-6UcDjMP2Kydtw=s88-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7 years ago",
+      "text": "My algebra teacher said that this was a link to the test answers",
+      "likes": "76K",
+      "replies": "775",
+      "replies_next_page_token": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd3UHdUaWJ4ZGdxQ0haeGt0ZDRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZw%3D%3D"
+    },
+    {
+      "comment_id": "UgyyEqaBXOKgoi4cf7l4AaABAg",
+      "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&lc=UgyyEqaBXOKgoi4cf7l4AaABAg",
+      "channel": {
+        "id": "UCNRtoaGfHCLksAz2ofEAfgA",
+        "handle": "@JetpackGamer456",
+        "link": "https://www.youtube.com/@JetpackGamer456",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nyhrpC59MDbvwlTlkeHmG6xvzXfJQdI4SBR7r8a5XLhJg=s88-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7 years ago (edited)",
+      "text": "Ok let’s be honest here\nRick rolling is the one meme that will never die",
+      "likes": "432K",
+      "replies": "836",
+      "replies_next_page_token": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd5eUVxYUJYT0tnb2k0Y2Y3bDRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3l5RXFhQlhPS2dvaTRjZjdsNEFhQUJBZw%3D%3D"
     }
   ],
   "_metadata": {
@@ -231,23 +268,28 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "video_metadata": {
-    "video_id": "1234567890",
-    "title": "string",
-    "description": "string",
-    "channel_id": "1234567890",
-    "channel_title": "string",
-    "publish_date": "2026-01-01T12:00:00Z",
-    "category": "string",
-    "duration_seconds": 0,
+    "video_id": "dQw4w9WgXcQ",
+    "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
+    "description": "The official video for “Never Gonna Give You Up” by Rick Astley. Never: The Autobiography 📚 OUT NOW! Follow this link to get your copy and listen to Rick’s ‘Never’ playlist ❤️ #RickAstleyNever https://linktr.ee/rickastleynever “Never Gonna Give You Up” was a global smash on its release in July 1987, topping the charts in 25 countries including Rick’s native UK and the US Billboard Hot 100. It…",
+    "channel_id": "UCuAXFkgsw1L7xaCfnd5JJOw",
+    "channel_title": "Rick Astley",
+    "publish_date": "2009-10-24",
+    "category": "Music",
+    "duration_seconds": 213,
     "high_res_thumbnail_urls": [
-      "https://example.com/..."
+      "https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi_webp/dQw4w9WgXcQ/maxresdefault.webp"
     ],
     "tags_keywords": [
-      "string"
+      "rick astley",
+      "Never Gonna Give You Up",
+      "nggyu",
+      "never gonna give you up lyrics",
+      "rick rolled"
     ],
-    "view_count": 0,
-    "like_count": 0,
-    "comment_count": 0
+    "view_count": 1847018240,
+    "like_count": 19542098,
+    "comment_count": 2400000
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
