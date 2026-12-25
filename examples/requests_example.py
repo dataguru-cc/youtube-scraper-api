@@ -1,9 +1,9 @@
 """YouTube scraper API: requests example.
 
 Runs DataGuru's YouTube APIs and prints the JSON they return:
-  - YouTube Channel Details: $0.0022 per successful request ($2.20 per 1,000)
+  - YouTube Channel Details: $0.0012 per successful request ($1.20 per 1,000)
   - YouTube Video Comments: $0.0012 per successful request ($1.20 per 1,000)
-  - YouTube Video Details: $0.0022 per successful request ($2.20 per 1,000)
+  - YouTube Video Details: $0.0012 per successful request ($1.20 per 1,000)
 
 Setup:
     pip install -r requirements.txt

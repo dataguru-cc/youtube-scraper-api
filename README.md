@@ -8,9 +8,9 @@ Scrape YouTube with a JSON API. This repo has working Python examples for DataGu
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [YouTube Channel Details](#youtube-channel-details) | Scrape YouTube channel metadata, subscriber count, total video count, description, and links. | $0.0022 | [https://dataguru.cc/apis/youtube-channel/](https://dataguru.cc/apis/youtube-channel/) |
+| [YouTube Channel Details](#youtube-channel-details) | Scrape YouTube channel metadata, subscriber count, total video count, description, and links. | $0.0012 | [https://dataguru.cc/apis/youtube-channel/](https://dataguru.cc/apis/youtube-channel/) |
 | [YouTube Video Comments](#youtube-video-comments) | Extract top comments, author usernames, upvote counts, and replies from a YouTube video. | $0.0012 | [https://dataguru.cc/apis/youtube-comments/](https://dataguru.cc/apis/youtube-comments/) |
-| [YouTube Video Details](#youtube-video-details) | Extract YouTube video details, views, likes, publication date, description, and tags. | $0.0022 | [https://dataguru.cc/apis/youtube-video/](https://dataguru.cc/apis/youtube-video/) |
+| [YouTube Video Details](#youtube-video-details) | Extract YouTube video details, views, likes, publication date, description, and tags. | $0.0012 | [https://dataguru.cc/apis/youtube-video/](https://dataguru.cc/apis/youtube-video/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape YouTube channel metadata, subscriber count, total video count, description, and links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/youtube/channel`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/youtube-channel/
 - Documentation: https://dataguru.cc/documentation/youtube-channel/
@@ -243,7 +243,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract YouTube video details, views, likes, publication date, description, and tags.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/youtube/video`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/youtube-video/
 - Documentation: https://dataguru.cc/documentation/youtube-video/
