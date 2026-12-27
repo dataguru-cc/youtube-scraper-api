@@ -46,7 +46,7 @@ Scrape YouTube channel metadata, subscriber count, total video count, descriptio
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/youtube/channel`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/youtube-channel/
 - Documentation: https://dataguru.cc/documentation/youtube-channel/
 
@@ -154,7 +154,7 @@ Extract top comments, author usernames, upvote counts, and replies from a YouTub
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/youtube/comments`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/youtube-comments/
 - Documentation: https://dataguru.cc/documentation/youtube-comments/
 
@@ -244,7 +244,7 @@ Extract YouTube video details, views, likes, publication date, description, and 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/youtube/video`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/youtube-video/
 - Documentation: https://dataguru.cc/documentation/youtube-video/
 
